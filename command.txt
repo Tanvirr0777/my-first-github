@@ -1,6 +1,13 @@
+#once initialize
 git init
+
+#every time to add
 git add .
+
+#every time you commit
 git commit -m "first commit"
+
+ 
 git branch -M main
 git remote add origin https://github.com/Tanvirr0777/my-first-github.git
 git push -u origin main
